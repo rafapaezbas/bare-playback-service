@@ -1,0 +1,43 @@
+{
+  "name": "bare-playback-service",
+  "version": "0.1.0",
+  "description": "Android foreground service that keeps a Bare app playing audio, and on the network, with the screen off",
+  "exports": {
+    "./package": "./package.json",
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "binding.cc",
+    "binding.js",
+    "CMakeLists.txt",
+    "lib",
+    "prebuilds"
+  ],
+  "addon": true,
+  "scripts": {
+    "format": "prettier --write . && lunte --fix",
+    "lint": "prettier --check . && lunte",
+    "build": "bare-make generate --platform android --arch arm64 -D ANDROID_PLATFORM=android-34 -D ANDROID_STL=c++_shared && bare-make build && bare-make install"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "cmake-android": "^0.1.2",
+    "cmake-bare": "^1.18.0",
+    "lunte": "^1.8.0",
+    "prettier": "^3.4.1",
+    "prettier-config-holepunch": "^2.0.0"
+  },
+  "peerDependencies": {
+    "bare-build": "^2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "bare-build": {
+      "optional": true
+    }
+  }
+}
