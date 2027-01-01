@@ -26,6 +26,7 @@
   },
   "license": "Apache-2.0",
   "devDependencies": {
+    "bare-make": "^1.8.0",
     "cmake-android": "^0.1.2",
     "cmake-bare": "^1.18.0",
     "lunte": "^1.8.0",
@@ -39,5 +40,13 @@
     "bare-build": {
       "optional": true
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafapaezbas/bare-playback-service.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rafapaezbas/bare-playback-service/issues"
+  },
+  "homepage": "https://github.com/rafapaezbas/bare-playback-service#readme"
 }
